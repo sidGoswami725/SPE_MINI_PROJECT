@@ -7,7 +7,7 @@ pipeline {
         IMAGE_NAME = 'sidgoswami725/calculator-api'
     }
 
-    stages {
+    stages{
         stage('Checkout') {
             steps {
                 checkout scm
